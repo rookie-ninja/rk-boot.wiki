@@ -1,4 +1,3 @@
-# Roadmap
 Currently, rk-boot support bellow Entry types. We are planning to support more Entry types in rk-boot in the future releases.
 
 | Name | Category | Status | Dependency |
